@@ -1,0 +1,2670 @@
+[
+{
+"slug": "sum-of-array",
+"title": "Sum of Array",
+"difficulty": "Easy",
+"topics": [
+"Arrays"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n integers. Print their sum.",
+"sampleInput": "3\n7 21 49",
+"sampleOutput": "77",
+"tests": [
+{
+"input": "3\n7 21 49",
+"output": "77",
+"hidden": false
+},
+{
+"input": "1\n9",
+"output": "9",
+"hidden": true
+},
+{
+"input": "5\n7 15 25 -26 -27",
+"output": "-6",
+"hidden": true
+},
+{
+"input": "8\n15 10 30 28 -27 -38 7 -12",
+"output": "13",
+"hidden": true
+},
+{
+"input": "12\n-32 -39 18 38 31 -45 26 0 7 33 44 28",
+"output": "109",
+"hidden": true
+},
+{
+"input": "20\n33 -30 29 -49 17 -42 -43 -46 -26 -20 26 -47 49 9 -9 6 25 -25 16 -21",
+"output": "-148",
+"hidden": true
+}
+]
+},
+{
+"slug": "reverse-string",
+"title": "Reverse String",
+"difficulty": "Easy",
+"topics": [
+"Strings"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a string. Print it reversed.",
+"sampleInput": "e",
+"sampleOutput": "e",
+"tests": [
+{
+"input": "e",
+"output": "e",
+"hidden": false
+},
+{
+"input": "habhe",
+"output": "ehbah",
+"hidden": true
+},
+{
+"input": "gbefdea",
+"output": "aedfebg",
+"hidden": true
+},
+{
+"input": "bbgbegbaad",
+"output": "daabgebgbb",
+"hidden": true
+},
+{
+"input": "dahgggbdefbefag",
+"output": "gafebfedbggghad",
+"hidden": true
+},
+{
+"input": "bcdbaahhcdhdcggbggdaeeadc",
+"output": "cdaeeadggbggcdhdchhaabdcb",
+"hidden": true
+}
+]
+},
+{
+"slug": "is-prime",
+"title": "Is Prime",
+"difficulty": "Easy",
+"topics": [
+"Math"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read n. Print YES if n is prime, otherwise NO.",
+"sampleInput": "7",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "7",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "1",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "97",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "100",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "999983",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "2",
+"output": "YES",
+"hidden": true
+}
+]
+},
+{
+"slug": "even-or-odd",
+"title": "Even or Odd",
+"difficulty": "Easy",
+"topics": [
+"Conditions"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read n. Print Even or Odd.",
+"sampleInput": "1",
+"sampleOutput": "Odd",
+"tests": [
+{
+"input": "1",
+"output": "Odd",
+"hidden": false
+},
+{
+"input": "2",
+"output": "Even",
+"hidden": true
+},
+{
+"input": "0",
+"output": "Even",
+"hidden": true
+},
+{
+"input": "7",
+"output": "Odd",
+"hidden": true
+},
+{
+"input": "100",
+"output": "Even",
+"hidden": true
+},
+{
+"input": "12345",
+"output": "Odd",
+"hidden": true
+}
+]
+},
+{
+"slug": "factorial",
+"title": "Factorial",
+"difficulty": "Easy",
+"topics": [
+"Loops"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read n (0 <= n <= 15). Print n!.",
+"sampleInput": "0",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "0",
+"output": "1",
+"hidden": false
+},
+{
+"input": "1",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5",
+"output": "120",
+"hidden": true
+},
+{
+"input": "10",
+"output": "3628800",
+"hidden": true
+},
+{
+"input": "12",
+"output": "479001600",
+"hidden": true
+},
+{
+"input": "15",
+"output": "1307674368000",
+"hidden": true
+}
+]
+},
+{
+"slug": "count-vowels",
+"title": "Count Vowels",
+"difficulty": "Easy",
+"topics": [
+"Strings"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a lowercase string. Print the number of vowels (a, e, i, o, u).",
+"sampleInput": "mtu",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "mtu",
+"output": "1",
+"hidden": false
+},
+{
+"input": "sdbeg",
+"output": "1",
+"hidden": true
+},
+{
+"input": "oiaytkjm",
+"output": "3",
+"hidden": true
+},
+{
+"input": "cccgsuhatllt",
+"output": "2",
+"hidden": true
+},
+{
+"input": "oespsemfuejhthxg",
+"output": "5",
+"hidden": true
+},
+{
+"input": "fxurgvmptcnbddbqihxw",
+"output": "2",
+"hidden": true
+}
+]
+},
+{
+"slug": "maximum-element",
+"title": "Maximum Element",
+"difficulty": "Easy",
+"topics": [
+"Arrays"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n integers. Print the maximum.",
+"sampleInput": "3\n0 -18 3",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "3\n0 -18 3",
+"output": "3",
+"hidden": false
+},
+{
+"input": "1\n26",
+"output": "26",
+"hidden": true
+},
+{
+"input": "5\n12 -13 16 -28 42",
+"output": "42",
+"hidden": true
+},
+{
+"input": "8\n-42 -34 -21 11 21 33 28 28",
+"output": "33",
+"hidden": true
+},
+{
+"input": "12\n-41 -15 -23 -24 45 -48 -42 -16 2 7 -19 -43",
+"output": "45",
+"hidden": true
+},
+{
+"input": "20\n-45 -28 -14 -3 17 23 -34 -39 -4 -33 7 -8 34 43 38 16 24 -33 25 -46",
+"output": "43",
+"hidden": true
+}
+]
+},
+{
+"slug": "swap-two-numbers",
+"title": "Swap Two Numbers",
+"difficulty": "Easy",
+"topics": [
+"Input/Output"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a and b. Print b then a, separated by a space.",
+"sampleInput": "-95 22",
+"sampleOutput": "22 -95",
+"tests": [
+{
+"input": "-95 22",
+"output": "22 -95",
+"hidden": false
+},
+{
+"input": "-8 80",
+"output": "80 -8",
+"hidden": true
+},
+{
+"input": "-20 -91",
+"output": "-91 -20",
+"hidden": true
+},
+{
+"input": "-94 54",
+"output": "54 -94",
+"hidden": true
+},
+{
+"input": "63 -80",
+"output": "-80 63",
+"hidden": true
+},
+{
+"input": "24 -82",
+"output": "-82 24",
+"hidden": true
+}
+]
+},
+{
+"slug": "celsius-to-fahrenheit",
+"title": "Celsius to Fahrenheit",
+"difficulty": "Easy",
+"topics": [
+"Variables"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read integer C. Print C*9/5+32 with exactly one decimal place.",
+"sampleInput": "0",
+"sampleOutput": "32.0",
+"tests": [
+{
+"input": "0",
+"output": "32.0",
+"hidden": false
+},
+{
+"input": "100",
+"output": "212.0",
+"hidden": true
+},
+{
+"input": "-40",
+"output": "-40.0",
+"hidden": true
+},
+{
+"input": "37",
+"output": "98.6",
+"hidden": true
+},
+{
+"input": "25",
+"output": "77.0",
+"hidden": true
+},
+{
+"input": "-18",
+"output": "-0.4",
+"hidden": true
+}
+]
+},
+{
+"slug": "palindrome-check",
+"title": "Palindrome Check",
+"difficulty": "Easy",
+"topics": [
+"Strings"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a lowercase string. Print YES if it is a palindrome, else NO.",
+"sampleInput": "a",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "a",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "abba",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "racecar",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "abca",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "level",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "abcba",
+"output": "YES",
+"hidden": true
+}
+]
+},
+{
+"slug": "fizzbuzz",
+"title": "FizzBuzz",
+"difficulty": "Easy",
+"topics": [
+"Loops"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read n. For 1..n print FizzBuzz (multiple of 15), Fizz (3), Buzz (5) or the number, one per line.",
+"sampleInput": "1",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "1",
+"output": "1",
+"hidden": false
+},
+{
+"input": "3",
+"output": "1\n2\nFizz",
+"hidden": true
+},
+{
+"input": "5",
+"output": "1\n2\nFizz\n4\nBuzz",
+"hidden": true
+},
+{
+"input": "15",
+"output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz",
+"hidden": true
+},
+{
+"input": "16",
+"output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16",
+"hidden": true
+},
+{
+"input": "30",
+"output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz",
+"hidden": true
+}
+]
+},
+{
+"slug": "digit-sum",
+"title": "Digit Sum",
+"difficulty": "Easy",
+"topics": [
+"Math"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read n >= 0. Print the sum of its digits.",
+"sampleInput": "0",
+"sampleOutput": "0",
+"tests": [
+{
+"input": "0",
+"output": "0",
+"hidden": false
+},
+{
+"input": "5",
+"output": "5",
+"hidden": true
+},
+{
+"input": "123",
+"output": "6",
+"hidden": true
+},
+{
+"input": "99999",
+"output": "45",
+"hidden": true
+},
+{
+"input": "909090",
+"output": "27",
+"hidden": true
+},
+{
+"input": "1234567890",
+"output": "45",
+"hidden": true
+}
+]
+},
+{
+"slug": "leap-year",
+"title": "Leap Year",
+"difficulty": "Easy",
+"topics": [
+"Conditions"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a year. Print YES if it is a leap year, else NO.",
+"sampleInput": "2000",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "2000",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "1900",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "2024",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "2023",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "2100",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "1600",
+"output": "YES",
+"hidden": true
+}
+]
+},
+{
+"slug": "array-average",
+"title": "Array Average",
+"difficulty": "Easy",
+"topics": [
+"Arrays"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n non-negative integers. Print the floor of the average.",
+"sampleInput": "3\n93 39 40",
+"sampleOutput": "57",
+"tests": [
+{
+"input": "3\n93 39 40",
+"output": "57",
+"hidden": false
+},
+{
+"input": "1\n17",
+"output": "17",
+"hidden": true
+},
+{
+"input": "5\n9 9 57 69 47",
+"output": "38",
+"hidden": true
+},
+{
+"input": "8\n94 5 94 94 90 16 43 45",
+"output": "60",
+"hidden": true
+},
+{
+"input": "12\n10 87 60 9 53 3 63 73 1 79 84 48",
+"output": "47",
+"hidden": true
+},
+{
+"input": "20\n48 74 1 77 9 10 11 81 14 32 53 93 42 49 94 88 74 58 56 59",
+"output": "51",
+"hidden": true
+}
+]
+},
+{
+"slug": "binary-search-index",
+"title": "Binary Search Index",
+"difficulty": "Medium",
+"topics": [
+"Binary Search"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n and target. Line 2: n sorted integers. Print the 0-based index of target, or -1.",
+"sampleInput": "3 70\n11 67 70",
+"sampleOutput": "2",
+"tests": [
+{
+"input": "3 70\n11 67 70",
+"output": "2",
+"hidden": false
+},
+{
+"input": "2 79\n4 40",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "5 3\n3 12 30 62 90",
+"output": "0",
+"hidden": true
+},
+{
+"input": "8 20\n2 33 39 48 63 64 79 85",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "12 64\n22 26 31 42 44 57 64 67 79 85 87 97",
+"output": "6",
+"hidden": true
+},
+{
+"input": "20 17\n6 9 18 22 26 27 28 29 33 36 41 45 50 56 64 75 82 86 92 97",
+"output": "-1",
+"hidden": true
+}
+]
+},
+{
+"slug": "two-sum",
+"title": "Two Sum",
+"difficulty": "Medium",
+"topics": [
+"Hash Maps"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n and target. Line 2: n integers. Exactly one pair i<j sums to target. Print i and j (0-based).",
+"sampleInput": "3 57\n27 30 5",
+"sampleOutput": "0 1",
+"tests": [
+{
+"input": "3 57\n27 30 5",
+"output": "0 1",
+"hidden": false
+},
+{
+"input": "2 68\n18 50",
+"output": "0 1",
+"hidden": true
+},
+{
+"input": "5 60\n49 27 11 -21 -26",
+"output": "0 2",
+"hidden": true
+},
+{
+"input": "8 -2\n28 -6 -27 4 0 -12 -24 50",
+"output": "1 3",
+"hidden": true
+},
+{
+"input": "12 -25\n-17 50 38 53 51 17 -21 57 -5 30 2 -8",
+"output": "0 11",
+"hidden": true
+},
+{
+"input": "20 44\n30 38 -26 -8 -2 4 14 39 59 36 34 48 -10 20 -19 22 19 -14 27 28",
+"output": "0 6",
+"hidden": true
+}
+]
+},
+{
+"slug": "merge-sorted-arrays",
+"title": "Merge Sorted Arrays",
+"difficulty": "Medium",
+"topics": [
+"Sorting"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n m. Line 2: sorted array A. Line 3: sorted array B. Print the merged sorted array.",
+"sampleInput": "1 1\n4\n15",
+"sampleOutput": "4 15",
+"tests": [
+{
+"input": "1 1\n4\n15",
+"output": "4 15",
+"hidden": false
+},
+{
+"input": "3 2\n16 21 36\n12 30",
+"output": "12 16 21 30 36",
+"hidden": true
+},
+{
+"input": "4 4\n1 9 32 40\n-14 -7 0 21",
+"output": "-14 -7 0 1 9 21 32 40",
+"hidden": true
+},
+{
+"input": "5 3\n21 26 31 32 35\n-13 25 39",
+"output": "-13 21 25 26 31 32 35 39",
+"hidden": true
+},
+{
+"input": "6 6\n-15 -7 -5 -1 4 37\n-4 0 14 30 38 39",
+"output": "-15 -7 -5 -4 -1 0 4 14 30 37 38 39",
+"hidden": true
+},
+{
+"input": "8 5\n-19 -18 -15 2 8 12 25 34\n-3 1 6 15 29",
+"output": "-19 -18 -15 -3 1 2 6 8 12 15 25 29 34",
+"hidden": true
+}
+]
+},
+{
+"slug": "valid-parentheses",
+"title": "Valid Parentheses",
+"difficulty": "Medium",
+"topics": [
+"Stack"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a string of ()[]{}. Print YES if balanced, else NO.",
+"sampleInput": "()",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "()",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "()[]{}",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "(]",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "([)]",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "{[()]}",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "(((",
+"output": "NO",
+"hidden": true
+}
+]
+},
+{
+"slug": "longest-unique-substring",
+"title": "Longest Unique Substring",
+"difficulty": "Medium",
+"topics": [
+"Sliding Window"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Read a lowercase string. Print the length of the longest substring without repeated characters.",
+"sampleInput": "d",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "d",
+"output": "1",
+"hidden": false
+},
+{
+"input": "abad",
+"output": "3",
+"hidden": true
+},
+{
+"input": "abcbdbd",
+"output": "3",
+"hidden": true
+},
+{
+"input": "dabdcbccdb",
+"output": "4",
+"hidden": true
+},
+{
+"input": "cbcdbdaadaadad",
+"output": "3",
+"hidden": true
+},
+{
+"input": "abadddcbddbcddcabdac",
+"output": "4",
+"hidden": true
+}
+]
+},
+{
+"slug": "container-with-most-water",
+"title": "Container With Most Water",
+"difficulty": "Medium",
+"topics": [
+"Two Pointers"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n heights. Print the largest water area between two lines (min height x distance).",
+"sampleInput": "3\n9 45 50",
+"sampleOutput": "45",
+"tests": [
+{
+"input": "3\n9 45 50",
+"output": "45",
+"hidden": false
+},
+{
+"input": "2\n2 3",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5\n13 10 15 1 44",
+"output": "52",
+"hidden": true
+},
+{
+"input": "8\n19 21 47 23 16 40 32 7",
+"output": "128",
+"hidden": true
+},
+{
+"input": "12\n32 47 38 8 33 40 17 46 13 45 34 28",
+"output": "360",
+"hidden": true
+},
+{
+"input": "20\n2 25 41 27 34 40 11 35 14 41 35 41 14 34 14 35 40 38 9 15",
+"output": "570",
+"hidden": true
+}
+]
+},
+{
+"slug": "reverse-linked-list",
+"title": "Reverse Linked List",
+"difficulty": "Medium",
+"topics": [
+"Linked Lists"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: node values of a linked list. Print the list reversed.",
+"sampleInput": "3\n95 81 45",
+"sampleOutput": "45 81 95",
+"tests": [
+{
+"input": "3\n95 81 45",
+"output": "45 81 95",
+"hidden": false
+},
+{
+"input": "1\n24",
+"output": "24",
+"hidden": true
+},
+{
+"input": "5\n41 78 41 25 28",
+"output": "28 25 41 78 41",
+"hidden": true
+},
+{
+"input": "8\n25 13 18 31 17 94 12 34",
+"output": "34 12 94 17 31 18 13 25",
+"hidden": true
+},
+{
+"input": "12\n50 13 56 54 70 91 17 26 52 81 88 3",
+"output": "3 88 81 52 26 17 91 70 54 56 13 50",
+"hidden": true
+},
+{
+"input": "20\n13 26 73 88 46 47 15 91 65 82 98 44 65 88 25 10 62 14 4 5",
+"output": "5 4 14 62 10 25 88 65 44 98 82 65 91 15 47 46 88 73 26 13",
+"hidden": true
+}
+]
+},
+{
+"slug": "queue-via-stacks",
+"title": "Queue via Stacks",
+"difficulty": "Medium",
+"topics": [
+"Queue"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: q. Then q operations: \"push x\" or \"pop\". A queue built from two stacks; print the value of every pop, one per line (pop never occurs on an empty queue).",
+"sampleInput": "4\npush 98\npush 66\npush 62\npop",
+"sampleOutput": "98",
+"tests": [
+{
+"input": "4\npush 98\npush 66\npush 62\npop",
+"output": "98",
+"hidden": false
+},
+{
+"input": "4\npush 19\npop\npush 15\npop",
+"output": "19\n15",
+"hidden": true
+},
+{
+"input": "8\npush 21\npush 87\npop\npop\npush 88\npush 98\npop\npop",
+"output": "21\n87\n88\n98",
+"hidden": true
+},
+{
+"input": "10\npush 55\npush 56\npop\npop\npush 82\npush 26\npop\npush 95\npop\npush 78",
+"output": "55\n56\n82\n26",
+"hidden": true
+},
+{
+"input": "14\npush 22\npop\npush 2\npop\npush 11\npush 91\npush 81\npush 73\npush 65\npush 44\npush 34\npop\npop\npush 21",
+"output": "22\n2\n11\n91",
+"hidden": true
+},
+{
+"input": "20\npush 52\npop\npush 43\npush 89\npop\npush 24\npush 93\npop\npush 39\npush 2\npush 82\npush 7\npop\npush 86\npop\npop\npush 24\npush 50\npush 64\npush 90",
+"output": "52\n43\n89\n24\n93\n39",
+"hidden": true
+}
+]
+},
+{
+"slug": "subsets-generator",
+"title": "Subsets Generator",
+"difficulty": "Medium",
+"topics": [
+"Recursion"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n and target. Line 2: n distinct positive integers. Print how many subsets sum to target.",
+"sampleInput": "3 19\n2 13 7",
+"sampleOutput": "0",
+"tests": [
+{
+"input": "3 19\n2 13 7",
+"output": "0",
+"hidden": false
+},
+{
+"input": "2 3\n1 2",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5 13\n2 12 4 5 8",
+"output": "1",
+"hidden": true
+},
+{
+"input": "8 17\n9 1 4 11 7 13 2 3",
+"output": "7",
+"hidden": true
+},
+{
+"input": "12 21\n5 6 9 12 11 7 2 13 4 1 14 8",
+"output": "30",
+"hidden": true
+},
+{
+"input": "12 40\n7 8 3 13 9 1 14 4 11 12 6 5",
+"output": "96",
+"hidden": true
+}
+]
+},
+{
+"slug": "top-k-frequent",
+"title": "Top K Frequent",
+"difficulty": "Medium",
+"topics": [
+"Hash Maps"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n k. Line 2: n integers. Print the k most frequent values (ties: smaller value first), separated by spaces.",
+"sampleInput": "3 2\n3 5 3",
+"sampleOutput": "3 5",
+"tests": [
+{
+"input": "3 2\n3 5 3",
+"output": "3 5",
+"hidden": false
+},
+{
+"input": "3 2\n3 5 3",
+"output": "3 5",
+"hidden": true
+},
+{
+"input": "5 3\n1 1 2 5 1",
+"output": "1 2 5",
+"hidden": true
+},
+{
+"input": "8 3\n2 4 4 1 3 4 1 5",
+"output": "4 1 2",
+"hidden": true
+},
+{
+"input": "12 5\n1 2 4 4 3 2 1 5 1 4 2 2",
+"output": "2 1 4 3 5",
+"hidden": true
+},
+{
+"input": "20 4\n1 1 5 4 4 1 2 1 3 5 2 1 3 4 2 4 4 5 3 5",
+"output": "1 4 5 2",
+"hidden": true
+}
+]
+},
+{
+"slug": "move-zeroes",
+"title": "Move Zeroes",
+"difficulty": "Medium",
+"topics": [
+"Two Pointers"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n integers. Move all zeros to the end, keeping the order of the rest. Print the array.",
+"sampleInput": "3\n2 1 2",
+"sampleOutput": "2 1 2",
+"tests": [
+{
+"input": "3\n2 1 2",
+"output": "2 1 2",
+"hidden": false
+},
+{
+"input": "1\n1",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5\n1 3 0 2 2",
+"output": "1 3 2 2 0",
+"hidden": true
+},
+{
+"input": "8\n2 2 1 2 1 1 1 1",
+"output": "2 2 1 2 1 1 1 1",
+"hidden": true
+},
+{
+"input": "12\n0 0 0 2 2 3 0 0 0 1 2 0",
+"output": "2 2 3 1 2 0 0 0 0 0 0 0",
+"hidden": true
+},
+{
+"input": "20\n0 1 1 2 3 3 2 1 2 2 3 1 0 0 3 1 3 3 2 3",
+"output": "1 1 2 3 3 2 1 2 2 3 1 3 1 3 3 2 3 0 0 0",
+"hidden": true
+}
+]
+},
+{
+"slug": "max-sum-subarray-k",
+"title": "Max Sum Subarray K",
+"difficulty": "Medium",
+"topics": [
+"Sliding Window"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n k. Line 2: n integers. Print the maximum sum of k consecutive elements.",
+"sampleInput": "3 1\n3 -11 21",
+"sampleOutput": "21",
+"tests": [
+{
+"input": "3 1\n3 -11 21",
+"output": "21",
+"hidden": false
+},
+{
+"input": "2 2\n-2 15",
+"output": "13",
+"hidden": true
+},
+{
+"input": "5 2\n7 21 3 17 -14",
+"output": "28",
+"hidden": true
+},
+{
+"input": "8 8\n36 0 -15 14 -15 7 16 16",
+"output": "59",
+"hidden": true
+},
+{
+"input": "12 8\n32 23 9 -1 32 29 -20 -16 -1 -7 38 22",
+"output": "88",
+"hidden": true
+},
+{
+"input": "20 20\n-15 24 -1 11 26 28 24 0 -2 36 -11 -6 2 22 26 0 3 38 -13 0",
+"output": "192",
+"hidden": true
+}
+]
+},
+{
+"slug": "next-greater-element",
+"title": "Next Greater Element",
+"difficulty": "Medium",
+"topics": [
+"Stack"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: n integers. For each element print the next greater element to its right, or -1.",
+"sampleInput": "3\n23 15 19",
+"sampleOutput": "-1 19 -1",
+"tests": [
+{
+"input": "3\n23 15 19",
+"output": "-1 19 -1",
+"hidden": false
+},
+{
+"input": "1\n20",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "5\n30 29 22 30 9",
+"output": "-1 30 30 -1 -1",
+"hidden": true
+},
+{
+"input": "8\n15 17 26 10 15 11 8 13",
+"output": "17 26 -1 15 -1 13 13 -1",
+"hidden": true
+},
+{
+"input": "12\n30 24 29 17 8 3 12 27 12 1 12 22",
+"output": "-1 29 -1 27 12 12 27 -1 22 12 22 -1",
+"hidden": true
+},
+{
+"input": "20\n13 19 13 26 7 24 19 12 26 13 18 5 27 19 19 6 6 3 25 15",
+"output": "19 26 26 27 24 26 26 26 27 18 27 27 -1 25 25 25 25 25 -1 -1",
+"hidden": true
+}
+]
+},
+{
+"slug": "kth-largest",
+"title": "Kth Largest",
+"difficulty": "Medium",
+"topics": [
+"Sorting"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n k. Line 2: n integers. Print the k-th largest value.",
+"sampleInput": "3 2\n31 -19 -6",
+"sampleOutput": "-6",
+"tests": [
+{
+"input": "3 2\n31 -19 -6",
+"output": "-6",
+"hidden": false
+},
+{
+"input": "2 1\n14 -10",
+"output": "14",
+"hidden": true
+},
+{
+"input": "5 5\n-2 -19 21 33 31",
+"output": "-19",
+"hidden": true
+},
+{
+"input": "8 7\n-16 17 14 -1 30 14 -15 1",
+"output": "-15",
+"hidden": true
+},
+{
+"input": "12 2\n-3 27 -14 37 0 -15 -19 20 21 -11 -14 27",
+"output": "27",
+"hidden": true
+},
+{
+"input": "20 14\n-5 25 -6 11 28 38 13 1 28 9 5 2 1 31 1 23 -12 11 11 14",
+"output": "2",
+"hidden": true
+}
+]
+},
+{
+"slug": "longest-common-subsequence",
+"title": "Longest Common Subsequence",
+"difficulty": "Hard",
+"topics": [
+"Dynamic Programming"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Two lines: strings A and B. Print the length of their longest common subsequence.",
+"sampleInput": "cac\ncabc",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "cac\ncabc",
+"output": "3",
+"hidden": false
+},
+{
+"input": "babab\ncca",
+"output": "1",
+"hidden": true
+},
+{
+"input": "cbcaabba\nacacbca",
+"output": "4",
+"hidden": true
+},
+{
+"input": "babbcbbabb\ncabcaaaba",
+"output": "5",
+"hidden": true
+},
+{
+"input": "cbabaaabacac\ncbccababbabc",
+"output": "8",
+"hidden": true
+},
+{
+"input": "ccbbbbbccababaa\nabccbacaabbbac",
+"output": "8",
+"hidden": true
+}
+]
+},
+{
+"slug": "0-1-knapsack",
+"title": "0/1 Knapsack",
+"difficulty": "Hard",
+"topics": [
+"Dynamic Programming"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n W. Then n lines \"weight value\". Print the maximum total value with total weight <= W (each item once).",
+"sampleInput": "3 18\n10 28\n3 14\n3 25",
+"sampleOutput": "67",
+"tests": [
+{
+"input": "3 18\n10 28\n3 14\n3 25",
+"output": "67",
+"hidden": false
+},
+{
+"input": "2 15\n3 9\n9 5",
+"output": "14",
+"hidden": true
+},
+{
+"input": "5 25\n10 9\n9 18\n1 5\n10 25\n3 1",
+"output": "49",
+"hidden": true
+},
+{
+"input": "8 11\n3 27\n3 3\n6 9\n10 23\n9 4\n8 23\n8 3\n10 18",
+"output": "50",
+"hidden": true
+},
+{
+"input": "10 21\n5 1\n4 14\n4 30\n2 26\n8 7\n1 18\n7 17\n8 6\n5 11\n5 13",
+"output": "112",
+"hidden": true
+},
+{
+"input": "10 7\n9 10\n8 22\n2 12\n2 22\n3 4\n7 22\n8 24\n2 21\n8 1\n7 23",
+"output": "55",
+"hidden": true
+}
+]
+},
+{
+"slug": "dijkstra-shortest-path",
+"title": "Dijkstra Shortest Path",
+"difficulty": "Hard",
+"topics": [
+"Shortest Paths"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n m. Then m lines \"u v w\" (directed edge). Print the shortest distance from 1 to n, or -1.",
+"sampleInput": "3 5\n1 2 2\n2 1 4\n3 1 5\n3 2 9\n3 2 6",
+"sampleOutput": "-1",
+"tests": [
+{
+"input": "3 5\n1 2 2\n2 1 4\n3 1 5\n3 2 9\n3 2 6",
+"output": "-1",
+"hidden": false
+},
+{
+"input": "2 4\n1 2 4\n1 2 2\n2 1 5\n2 1 8",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5 10\n4 1 2\n2 1 3\n2 5 4\n4 1 8\n5 1 2\n2 1 3\n1 4 7\n1 3 7\n5 2 4\n2 4 8",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "8 12\n7 5 1\n7 5 6\n4 6 9\n1 3 6\n4 3 5\n8 1 9\n7 2 9\n6 7 5\n2 5 3\n5 7 9\n5 8 4\n6 5 9",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "8 15\n3 5 4\n4 5 1\n4 7 2\n3 2 8\n7 6 6\n6 1 6\n5 4 2\n8 6 3\n4 5 9\n2 5 5\n3 6 6\n3 1 1\n5 6 6\n4 7 6\n3 2 9",
+"output": "-1",
+"hidden": true
+},
+{
+"input": "8 8\n8 1 7\n3 7 3\n5 7 7\n1 2 4\n7 4 1\n3 5 7\n2 5 7\n3 8 9",
+"output": "-1",
+"hidden": true
+}
+]
+},
+{
+"slug": "number-of-islands",
+"title": "Number of Islands",
+"difficulty": "Hard",
+"topics": [
+"Graphs"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: r c. Then r rows of 0/1. Print the number of 4-connected islands of 1s.",
+"sampleInput": "2 2\n01\n01",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "2 2\n01\n01",
+"output": "1",
+"hidden": false
+},
+{
+"input": "3 3\n000\n110\n111",
+"output": "1",
+"hidden": true
+},
+{
+"input": "4 4\n1111\n1100\n1110\n1011",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5 5\n11100\n01010\n10011\n00110\n01000",
+"output": "4",
+"hidden": true
+},
+{
+"input": "6 6\n001010\n101001\n110100\n101111\n101001\n001110",
+"output": "5",
+"hidden": true
+},
+{
+"input": "8 8\n00000011\n11011100\n01001001\n11001001\n00101000\n11100100\n01000011\n01000111",
+"output": "7",
+"hidden": true
+}
+]
+},
+{
+"slug": "n-queens",
+"title": "N-Queens",
+"difficulty": "Hard",
+"topics": [
+"Backtracking"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Read n (1 <= n <= 8). Print the number of ways to place n non-attacking queens on an n x n board.",
+"sampleInput": "1",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "1",
+"output": "1",
+"hidden": false
+},
+{
+"input": "2",
+"output": "0",
+"hidden": true
+},
+{
+"input": "4",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5",
+"output": "10",
+"hidden": true
+},
+{
+"input": "6",
+"output": "4",
+"hidden": true
+},
+{
+"input": "8",
+"output": "92",
+"hidden": true
+}
+]
+},
+{
+"slug": "union-find-components",
+"title": "Union Find Components",
+"difficulty": "Hard",
+"topics": [
+"Disjoint Set Union"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n m. Then m lines \"u v\" (undirected). Print the number of connected components.",
+"sampleInput": "3 0",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "3 0",
+"output": "3",
+"hidden": false
+},
+{
+"input": "2 2\n2 1\n1 2",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5 4\n4 2\n4 3\n2 3\n4 2",
+"output": "3",
+"hidden": true
+},
+{
+"input": "8 7\n5 1\n4 5\n1 5\n8 7\n3 8\n3 5\n1 5",
+"output": "3",
+"hidden": true
+},
+{
+"input": "12 7\n7 9\n8 5\n1 2\n2 3\n10 11\n9 10\n12 4",
+"output": "5",
+"hidden": true
+},
+{
+"input": "20 19\n5 2\n10 14\n2 11\n20 17\n9 19\n16 3\n17 6\n13 9\n8 6\n16 15\n2 11\n14 15\n12 7\n2 5\n16 5\n5 15\n17 2\n1 8\n14 17",
+"output": "5",
+"hidden": true
+}
+]
+},
+{
+"slug": "lowest-common-ancestor",
+"title": "Lowest Common Ancestor",
+"difficulty": "Hard",
+"topics": [
+"Trees"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n. Line 2: parent of nodes 2..n (root is 1). Line 3: q. Then q lines \"u v\". Print the LCA of each pair, one per line.",
+"sampleInput": "3\n1 1\n3\n2 3\n2 2\n2 1",
+"sampleOutput": "1\n2\n1",
+"tests": [
+{
+"input": "3\n1 1\n3\n2 3\n2 2\n2 1",
+"output": "1\n2\n1",
+"hidden": false
+},
+{
+"input": "2\n1\n3\n1 2\n2 1\n1 2",
+"output": "1\n1\n1",
+"hidden": true
+},
+{
+"input": "5\n1 1 1 3\n3\n3 3\n5 2\n1 2",
+"output": "3\n1\n1",
+"hidden": true
+},
+{
+"input": "8\n1 1 3 3 5 6 7\n3\n3 8\n7 4\n7 7",
+"output": "3\n3\n7",
+"hidden": true
+},
+{
+"input": "12\n1 1 2 3 2 2 7 3 8 4 7\n3\n4 10\n8 5\n8 8",
+"output": "2\n1\n8",
+"hidden": true
+},
+{
+"input": "20\n1 1 2 2 5 4 4 2 1 5 6 5 10 1 9 6 9 17 13\n3\n19 7\n9 4\n12 2",
+"output": "2\n2\n2",
+"hidden": true
+}
+]
+},
+{
+"slug": "activity-selection",
+"title": "Activity Selection",
+"difficulty": "Hard",
+"topics": [
+"Greedy"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"start end\". Print the maximum number of non-overlapping activities (an activity may start exactly when another ends).",
+"sampleInput": "3\n4 10\n11 13\n7 13",
+"sampleOutput": "2",
+"tests": [
+{
+"input": "3\n4 10\n11 13\n7 13",
+"output": "2",
+"hidden": false
+},
+{
+"input": "2\n3 4\n10 14",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5\n14 15\n12 15\n8 13\n1 4\n12 17",
+"output": "3",
+"hidden": true
+},
+{
+"input": "8\n7 11\n1 3\n4 9\n19 21\n1 3\n9 13\n13 17\n17 23",
+"output": "5",
+"hidden": true
+},
+{
+"input": "12\n4 9\n17 20\n10 16\n14 20\n12 14\n6 9\n17 23\n14 18\n4 8\n16 19\n7 8\n9 12",
+"output": "4",
+"hidden": true
+},
+{
+"input": "20\n11 16\n6 8\n1 2\n20 24\n18 19\n9 15\n2 4\n17 23\n11 17\n3 6\n7 13\n8 9\n13 14\n12 16\n1 5\n12 15\n9 13\n8 10\n5 9\n6 10",
+"output": "8",
+"hidden": true
+}
+]
+},
+{
+"slug": "cycle-detection",
+"title": "Cycle Detection",
+"difficulty": "Hard",
+"topics": [
+"Graphs"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n m. Then m directed edges \"u v\". Print YES if the graph contains a cycle, else NO.",
+"sampleInput": "3 3\n2 1\n3 1\n3 2",
+"sampleOutput": "NO",
+"tests": [
+{
+"input": "3 3\n2 1\n3 1\n3 2",
+"output": "NO",
+"hidden": false
+},
+{
+"input": "3 5\n1 2\n2 3\n2 3\n1 3\n1 2",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "5 6\n1 4\n3 1\n4 5\n5 3\n4 3\n3 1",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "8 7\n1 3\n3 6\n3 5\n3 6\n4 8\n3 6\n1 5",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "8 10\n2 6\n1 5\n7 5\n7 1\n5 1\n8 4\n7 4\n1 7\n3 6\n5 3",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "8 14\n4 6\n1 2\n3 4\n3 4\n2 4\n1 5\n1 7\n4 5\n7 8\n2 5\n3 6\n1 6\n1 3\n4 6",
+"output": "NO",
+"hidden": true
+}
+]
+},
+{
+"slug": "coin-change-ways",
+"title": "Coin Change Ways",
+"difficulty": "Hard",
+"topics": [
+"Dynamic Programming"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n target. Line 2: n coin values (unlimited use). Print the number of coin combinations that make target.",
+"sampleInput": "3 17\n3 4 10",
+"sampleOutput": "2",
+"tests": [
+{
+"input": "3 17\n3 4 10",
+"output": "2",
+"hidden": false
+},
+{
+"input": "2 10\n6 8",
+"output": "0",
+"hidden": true
+},
+{
+"input": "4 30\n10 5 6 4",
+"output": "14",
+"hidden": true
+},
+{
+"input": "4 14\n6 9 8 2",
+"output": "5",
+"hidden": true
+},
+{
+"input": "4 25\n4 6 9 8",
+"output": "4",
+"hidden": true
+},
+{
+"input": "4 10\n9 3 2 1",
+"output": "15",
+"hidden": true
+}
+]
+},
+{
+"slug": "range-sum-segment-tree",
+"title": "Range Sum Segment Tree",
+"difficulty": "Hard",
+"topics": [
+"Segment Trees"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n q. Line 2: the array. Then q queries: \"1 i x\" sets a[i]=x (1-based); \"2 l r\" asks for the sum of a[l..r]. Print an answer for every type-2 query.",
+"sampleInput": "3 6\n23 16 7\n2 3 3\n1 2 23\n2 2 2\n1 2 21\n1 2 16\n2 1 3",
+"sampleOutput": "7\n23\n46",
+"tests": [
+{
+"input": "3 6\n23 16 7\n2 3 3\n1 2 23\n2 2 2\n1 2 21\n1 2 16\n2 1 3",
+"output": "7\n23\n46",
+"hidden": false
+},
+{
+"input": "2 6\n-1 3\n2 2 2\n2 2 2\n1 1 27\n2 2 2\n2 2 2\n2 1 2",
+"output": "3\n3\n3\n3\n30",
+"hidden": true
+},
+{
+"input": "5 6\n-1 -6 1 -2 -7\n1 3 5\n2 1 4\n2 2 4\n2 4 5\n2 4 5\n2 1 5",
+"output": "-4\n-3\n-9\n-9\n-11",
+"hidden": true
+},
+{
+"input": "8 6\n5 16 30 17 0 27 15 4\n1 6 25\n2 2 5\n1 1 25\n2 3 5\n1 8 9\n2 1 8",
+"output": "63\n47\n137",
+"hidden": true
+},
+{
+"input": "12 6\n8 16 8 11 5 -4 21 3 14 26 7 26\n2 3 10\n1 2 26\n2 5 12\n1 3 11\n2 5 7\n2 1 12",
+"output": "84\n98\n22\n154",
+"hidden": true
+},
+{
+"input": "20 6\n26 16 26 -6 4 26 30 30 7 8 3 9 6 19 27 -6 2 -8 1 25\n1 3 -9\n2 10 20\n1 6 12\n1 7 17\n1 14 13\n2 1 20",
+"output": "86\n177",
+"hidden": true
+}
+]
+},
+{
+"slug": "word-search",
+"title": "Word Search",
+"difficulty": "Hard",
+"topics": [
+"Backtracking"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: r c. Then r rows of letters. Last line: the word. Print YES if the word can be traced through 4-adjacent cells without reusing a cell, else NO.",
+"sampleInput": "2 2\naa\nbb\naa",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "2 2\naa\nbb\naa",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "3 3\naaa\nbab\nabb\nabbb",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "3 3\nbaa\naab\nbbb\nbaaba",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "4 4\nbabb\naaaa\nabaa\nbaaa\nbaba",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "4 4\nabab\nabaa\nabaa\nbbba\naba",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "5 5\nbbaba\nabaab\nbbaab\nbbbba\nbaabb\naaba",
+"output": "YES",
+"hidden": true
+}
+]
+},
+{
+"slug": "heavy-light-path-queries",
+"title": "Heavy-Light Path Queries",
+"difficulty": "Expert",
+"topics": [
+"Heavy-Light Decomposition"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n q. Line 2: node values. Then n-1 edges \"u v\". Then q queries \"u v\". Print the sum of node values on the path from u to v, one per line.",
+"sampleInput": "4 3\n20 11 7 16\n1 2\n2 3\n2 4\n4 1\n2 4\n1 2",
+"sampleOutput": "47\n27\n31",
+"tests": [
+{
+"input": "4 3\n20 11 7 16\n1 2\n2 3\n2 4\n4 1\n2 4\n1 2",
+"output": "47\n27\n31",
+"hidden": false
+},
+{
+"input": "2 3\n5 4\n1 2\n1 2\n2 1\n1 1",
+"output": "9\n9\n5",
+"hidden": true
+},
+{
+"input": "6 3\n7 18 1 14 7 16\n1 2\n2 3\n3 4\n3 5\n4 6\n3 6\n2 1\n1 5",
+"output": "31\n25\n33",
+"hidden": true
+},
+{
+"input": "9 3\n5 12 6 4 11 2 12 8 10\n1 2\n2 3\n1 4\n1 5\n4 6\n1 7\n7 8\n2 9\n2 7\n3 7\n1 8",
+"output": "29\n35\n25",
+"hidden": true
+},
+{
+"input": "10 3\n14 13 1 11 11 9 20 7 7 6\n1 2\n1 3\n1 4\n2 5\n5 6\n6 7\n3 8\n4 9\n9 10\n3 3\n10 8\n1 3",
+"output": "1\n46\n15",
+"hidden": true
+},
+{
+"input": "10 3\n1 3 7 12 10 14 7 5 3 9\n1 2\n1 3\n2 4\n3 5\n5 6\n5 7\n3 8\n5 9\n4 10\n7 6\n10 7\n5 8",
+"output": "31\n49\n22",
+"hidden": true
+}
+]
+},
+{
+"slug": "convex-hull",
+"title": "Convex Hull",
+"difficulty": "Expert",
+"topics": [
+"Geometry"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n distinct points \"x y\". Print the number of vertices of the convex hull (collinear points are not vertices).",
+"sampleInput": "3\n2 1\n1 7\n1 4",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "3\n2 1\n1 7\n1 4",
+"output": "3",
+"hidden": false
+},
+{
+"input": "3\n5 4\n6 5\n3 6",
+"output": "3",
+"hidden": true
+},
+{
+"input": "5\n7 7\n1 7\n4 4\n1 2\n7 2",
+"output": "4",
+"hidden": true
+},
+{
+"input": "8\n3 4\n7 3\n3 6\n3 0\n1 4\n5 7\n3 2\n4 6",
+"output": "5",
+"hidden": true
+},
+{
+"input": "12\n3 4\n7 7\n5 0\n0 4\n2 7\n3 2\n2 5\n2 2\n4 5\n7 6\n5 2\n2 1",
+"output": "6",
+"hidden": true
+},
+{
+"input": "20\n4 5\n5 2\n5 4\n0 0\n5 3\n4 7\n1 7\n7 4\n3 2\n2 7\n1 0\n7 7\n2 0\n3 0\n6 7\n2 1\n2 5\n0 6\n6 4\n5 6",
+"output": "6",
+"hidden": true
+}
+]
+},
+{
+"slug": "modular-inverse-queries",
+"title": "Modular Inverse Queries",
+"difficulty": "Expert",
+"topics": [
+"Number Theory"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: q. Then q integers a (1 <= a < 1000000007). Print the inverse of a modulo 1000000007 for each, one per line.",
+"sampleInput": "1\n586183902",
+"sampleOutput": "251720867",
+"tests": [
+{
+"input": "1\n586183902",
+"output": "251720867",
+"hidden": false
+},
+{
+"input": "2\n705917453\n106760838",
+"output": "459286279\n953260855",
+"hidden": true
+},
+{
+"input": "3\n486540300\n962629366\n224664655",
+"output": "981397554\n907204274\n782894836",
+"hidden": true
+},
+{
+"input": "5\n94903104\n848355150\n390393155\n17345334\n402100163",
+"output": "755406035\n750442620\n634324054\n952564829\n526440320",
+"hidden": true
+},
+{
+"input": "6\n32497924\n776387312\n633749413\n718532434\n748724398\n369228493",
+"output": "664509313\n629940326\n51911766\n626154279\n289943086\n98040143",
+"hidden": true
+},
+{
+"input": "8\n964124210\n875837797\n937510510\n24944958\n717228912\n679675893\n167186370\n503788200",
+"output": "639593628\n65748210\n526684720\n671633166\n680023870\n111319010\n519771424\n432352839",
+"hidden": true
+}
+]
+},
+{
+"slug": "bitmask-tsp",
+"title": "Bitmask TSP",
+"difficulty": "Expert",
+"topics": [
+"Advanced DP"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n (n <= 8). Then an n x n cost matrix. Print the minimum cost of a tour that starts and ends at city 1 and visits every city once.",
+"sampleInput": "3\n0 3 12\n6 0 15\n17 11 0",
+"sampleOutput": "29",
+"tests": [
+{
+"input": "3\n0 3 12\n6 0 15\n17 11 0",
+"output": "29",
+"hidden": false
+},
+{
+"input": "2\n0 16\n20 0",
+"output": "36",
+"hidden": true
+},
+{
+"input": "5\n0 2 8 1 13\n14 0 8 18 4\n2 3 0 15 13\n7 17 19 0 7\n16 12 5 17 0",
+"output": "29",
+"hidden": true
+},
+{
+"input": "7\n0 13 4 3 1 6 20\n9 0 16 4 14 15 5\n1 12 0 12 1 4 12\n14 18 18 0 18 4 4\n10 17 19 4 0 3 19\n8 5 3 17 17 0 10\n10 12 8 8 19 14 0",
+"output": "26",
+"hidden": true
+},
+{
+"input": "7\n0 15 2 7 19 15 6\n18 0 4 15 5 4 17\n5 5 0 19 17 6 14\n20 20 4 0 14 1 8\n5 4 13 6 0 10 17\n20 1 13 4 16 0 10\n18 2 13 14 10 3 0",
+"output": "30",
+"hidden": true
+},
+{
+"input": "7\n0 7 9 18 4 14 11\n16 0 7 18 5 19 17\n4 13 0 10 9 20 9\n8 12 3 0 14 16 13\n12 14 11 15 0 4 2\n10 17 2 6 17 0 13\n18 11 13 8 4 12 0",
+"output": "39",
+"hidden": true
+}
+]
+},
+{
+"slug": "strongly-connected-components",
+"title": "Strongly Connected Components",
+"difficulty": "Expert",
+"topics": [
+"Graph Theory"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n m. Then m directed edges \"u v\". Print the number of strongly connected components.",
+"sampleInput": "3 2\n2 3\n2 1",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "3 2\n2 3\n2 1",
+"output": "3",
+"hidden": false
+},
+{
+"input": "2 4\n1 2\n2 1\n1 2\n1 2",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5 8\n3 5\n2 1\n3 2\n4 1\n5 3\n1 5\n2 3\n5 3",
+"output": "2",
+"hidden": true
+},
+{
+"input": "8 13\n6 4\n2 3\n2 1\n7 2\n5 3\n1 3\n3 7\n3 7\n5 6\n5 1\n8 1\n7 5\n2 5",
+"output": "4",
+"hidden": true
+},
+{
+"input": "8 9\n6 8\n1 5\n4 5\n1 7\n8 4\n6 8\n2 8\n2 4\n3 4",
+"output": "8",
+"hidden": true
+},
+{
+"input": "8 14\n7 8\n2 4\n6 8\n2 7\n2 7\n6 8\n2 6\n2 4\n5 6\n2 7\n4 1\n7 3\n3 7\n2 8",
+"output": "7",
+"hidden": true
+}
+]
+},
+{
+"slug": "persistent-segment-tree",
+"title": "Persistent Segment Tree",
+"difficulty": "Expert",
+"topics": [
+"Data Structures"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n q. Line 2: the array (version 0). Operations: \"1 v i x\" creates a new version (numbered 1, 2, ... in order) from version v with a[i]=x (1-based); \"2 v l r\" prints the sum of a[l..r] in version v.",
+"sampleInput": "3 6\n6 7 9\n1 0 1 14\n1 1 3 16\n1 1 2 17\n1 3 3 6\n1 4 1 12\n2 1 1 3",
+"sampleOutput": "30",
+"tests": [
+{
+"input": "3 6\n6 7 9\n1 0 1 14\n1 1 3 16\n1 1 2 17\n1 3 3 6\n1 4 1 12\n2 1 1 3",
+"output": "30",
+"hidden": false
+},
+{
+"input": "2 6\n4 7\n1 0 2 12\n1 0 2 11\n2 0 1 2\n2 1 1 2\n2 0 2 2\n2 0 1 2",
+"output": "11\n16\n7\n11",
+"hidden": true
+},
+{
+"input": "5 6\n8 6 5 2 4\n2 0 4 5\n1 0 2 6\n2 0 5 5\n2 0 3 5\n2 0 3 4\n2 0 1 5",
+"output": "6\n4\n11\n7\n25",
+"hidden": true
+},
+{
+"input": "8 6\n9 5 5 5 5 9 3 5\n1 0 4 18\n1 1 4 19\n2 0 6 8\n1 1 5 20\n1 2 6 1\n2 1 1 8",
+"output": "17\n59",
+"hidden": true
+},
+{
+"input": "8 6\n9 4 8 8 6 6 4 9\n1 0 1 10\n2 1 3 6\n2 0 3 7\n2 0 3 7\n1 1 7 12\n2 2 1 8",
+"output": "28\n32\n32\n63",
+"hidden": true
+},
+{
+"input": "8 6\n1 7 3 9 9 2 7 9\n2 0 6 6\n2 0 2 6\n1 0 1 4\n1 0 6 10\n2 1 1 2\n2 0 1 8",
+"output": "2\n30\n11\n47",
+"hidden": true
+}
+]
+},
+{
+"slug": "digit-dp-counting",
+"title": "Digit DP Counting",
+"difficulty": "Expert",
+"topics": [
+"Advanced DP"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: N and S. Print how many integers in [1, N] have digit sum S.",
+"sampleInput": "9 3",
+"sampleOutput": "1",
+"tests": [
+{
+"input": "9 3",
+"output": "1",
+"hidden": false
+},
+{
+"input": "50 6",
+"output": "5",
+"hidden": true
+},
+{
+"input": "100 14",
+"output": "5",
+"hidden": true
+},
+{
+"input": "999 10",
+"output": "63",
+"hidden": true
+},
+{
+"input": "10000 17",
+"output": "660",
+"hidden": true
+},
+{
+"input": "99999 23",
+"output": "6000",
+"hidden": true
+}
+]
+},
+{
+"slug": "max-flow",
+"title": "Max Flow",
+"difficulty": "Expert",
+"topics": [
+"Graph Theory"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n m. Then m lines \"u v c\" (directed edge with capacity c). Print the maximum flow from 1 to n.",
+"sampleInput": "3 6\n1 3 7\n1 2 4\n1 2 1\n3 1 3\n2 3 6\n1 2 3",
+"sampleOutput": "13",
+"tests": [
+{
+"input": "3 6\n1 3 7\n1 2 4\n1 2 1\n3 1 3\n2 3 6\n1 2 3",
+"output": "13",
+"hidden": false
+},
+{
+"input": "2 3\n2 1 8\n2 1 2\n1 2 2",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5 5\n3 5 1\n4 1 3\n2 1 1\n3 1 4\n4 2 7",
+"output": "0",
+"hidden": true
+},
+{
+"input": "6 11\n3 2 6\n4 1 4\n3 1 6\n5 3 9\n6 3 8\n6 2 7\n2 6 3\n2 3 8\n4 2 6\n2 6 5\n5 6 5",
+"output": "0",
+"hidden": true
+},
+{
+"input": "6 6\n2 3 4\n1 3 9\n3 2 1\n2 5 2\n1 5 4\n4 2 1",
+"output": "0",
+"hidden": true
+},
+{
+"input": "6 12\n5 2 6\n6 3 2\n1 4 3\n4 2 6\n2 4 5\n5 6 2\n4 1 1\n4 1 7\n1 4 3\n2 1 4\n2 4 4\n3 6 3",
+"output": "0",
+"hidden": true
+}
+]
+},
+{
+"slug": "path-sum",
+"title": "Path Sum",
+"difficulty": "Easy",
+"topics": [
+"Trees"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n and target. Line 2: node values. Line 3: parent of nodes 2..n (root is 1). Print YES if some root-to-leaf path sums to target, else NO.",
+"sampleInput": "3 10\n6 1 4\n1 1",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "3 10\n6 1 4\n1 1",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "2 13\n4 8\n1",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "5 7\n2 3 6 1 2\n1 1 2 2",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "8 13\n9 8 9 5 2 2 4 1\n1 1 3 1 3 5 5",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "12 12\n8 8 1 4 3 8 1 8 7 9 1 5\n1 1 1 3 5 1 3 8 8 6 10",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "20 23\n1 6 5 9 6 8 5 6 3 6 3 7 7 9 8 5 6 8 4 3\n1 1 2 2 1 1 2 7 8 10 11 2 8 1 3 11 1 6 10",
+"output": "NO",
+"hidden": true
+}
+]
+},
+{
+"slug": "inorder-traversal",
+"title": "Inorder Traversal",
+"difficulty": "Easy",
+"topics": [
+"Trees"
+],
+"points": 100,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print the inorder traversal of the values.",
+"sampleInput": "3\n11 3 2\n6 0 0\n26 0 0",
+"sampleOutput": "26 11 6",
+"tests": [
+{
+"input": "3\n11 3 2\n6 0 0\n26 0 0",
+"output": "26 11 6",
+"hidden": false
+},
+{
+"input": "2\n1 0 2\n12 0 0",
+"output": "1 12",
+"hidden": true
+},
+{
+"input": "5\n13 4 2\n21 5 3\n26 0 0\n-2 0 0\n22 0 0",
+"output": "-2 13 22 21 26",
+"hidden": true
+},
+{
+"input": "8\n27 4 2\n27 0 3\n20 0 7\n-6 5 6\n-4 0 0\n11 0 0\n22 0 8\n21 0 0",
+"output": "-4 -6 11 27 27 20 22 21",
+"hidden": true
+},
+{
+"input": "12\n6 2 5\n28 4 3\n16 9 12\n-7 6 10\n7 0 7\n3 0 0\n23 11 8\n-3 0 0\n18 0 0\n13 0 0\n26 0 0\n-6 0 0",
+"output": "3 -7 13 28 18 16 -6 6 7 26 23 -3",
+"hidden": true
+},
+{
+"input": "20\n21 2 0\n10 3 5\n6 0 4\n-7 6 7\n-8 14 9\n23 10 8\n12 0 12\n21 20 0\n30 11 19\n16 0 16\n-5 0 13\n1 17 15\n-2 0 18\n7 0 0\n9 0 0\n15 0 0\n10 0 0\n7 0 0\n2 0 0\n30 0 0",
+"output": "6 16 15 23 30 21 -7 12 10 1 9 10 7 -8 -5 -2 7 30 2 21",
+"hidden": true
+}
+]
+},
+{
+"slug": "tree-height",
+"title": "Tree Height",
+"difficulty": "Medium",
+"topics": [
+"Trees"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print the height: the number of nodes on the longest root-to-leaf path.",
+"sampleInput": "3\n30 0 2\n-1 0 3\n-6 0 0",
+"sampleOutput": "3",
+"tests": [
+{
+"input": "3\n30 0 2\n-1 0 3\n-6 0 0",
+"output": "3",
+"hidden": false
+},
+{
+"input": "2\n17 0 2\n16 0 0",
+"output": "2",
+"hidden": true
+},
+{
+"input": "5\n22 2 0\n5 0 3\n15 4 0\n13 5 0\n-7 0 0",
+"output": "5",
+"hidden": true
+},
+{
+"input": "8\n0 2 3\n24 0 5\n18 6 4\n11 8 0\n20 0 0\n8 7 0\n2 0 0\n-8 0 0",
+"output": "4",
+"hidden": true
+},
+{
+"input": "12\n10 4 2\n20 7 3\n-6 8 5\n12 6 0\n-3 0 0\n8 0 9\n4 0 0\n24 0 0\n22 10 0\n-5 11 12\n-7 0 0\n-3 0 0",
+"output": "6",
+"hidden": true
+},
+{
+"input": "20\n4 2 15\n17 3 4\n6 6 5\n21 13 0\n-4 9 7\n-2 0 8\n18 0 11\n18 10 0\n21 12 14\n17 0 0\n26 0 0\n23 0 17\n7 0 16\n28 0 0\n25 0 20\n17 0 0\n-9 18 0\n24 19 0\n-4 0 0\n3 0 0",
+"output": "9",
+"hidden": true
+}
+]
+},
+{
+"slug": "level-order-traversal",
+"title": "Level Order Traversal",
+"difficulty": "Medium",
+"topics": [
+"Trees"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print the values level by level, one line per level.",
+"sampleInput": "3\n30 2 3\n0 0 0\n2 0 0",
+"sampleOutput": "30\n0 2",
+"tests": [
+{
+"input": "3\n30 2 3\n0 0 0\n2 0 0",
+"output": "30\n0 2",
+"hidden": false
+},
+{
+"input": "2\n28 0 2\n11 0 0",
+"output": "28\n11",
+"hidden": true
+},
+{
+"input": "5\n20 4 2\n-6 5 3\n18 0 0\n-3 0 0\n21 0 0",
+"output": "20\n-3 -6\n21 18",
+"hidden": true
+},
+{
+"input": "8\n20 2 4\n30 3 6\n19 7 0\n-1 0 5\n18 0 0\n22 8 0\n27 0 0\n6 0 0",
+"output": "20\n30 -1\n19 22 18\n27 6",
+"hidden": true
+},
+{
+"input": "12\n21 7 2\n16 4 3\n-8 11 8\n15 6 5\n-5 0 9\n16 0 10\n20 0 0\n30 0 0\n-3 0 0\n4 0 12\n6 0 0\n22 0 0",
+"output": "21\n20 16\n15 -8\n16 -5 6 30\n4 -3\n22",
+"hidden": true
+},
+{
+"input": "20\n19 4 2\n4 7 3\n14 0 5\n18 6 18\n4 0 8\n19 19 0\n18 0 11\n11 13 9\n4 16 10\n30 0 0\n-8 17 12\n17 0 0\n10 20 14\n30 0 15\n-4 0 0\n20 0 0\n21 0 0\n26 0 0\n20 0 0\n15 0 0",
+"output": "19\n18 4\n19 26 18 14\n20 -8 4\n21 17 11\n10 4\n15 30 20 30\n-4",
+"hidden": true
+}
+]
+},
+{
+"slug": "validate-bst",
+"title": "Validate BST",
+"difficulty": "Medium",
+"topics": [
+"Trees"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print YES if it is a valid binary search tree (strictly smaller on the left, strictly larger on the right), else NO.",
+"sampleInput": "3\n87 2 0\n65 3 0\n52 0 0",
+"sampleOutput": "YES",
+"tests": [
+{
+"input": "3\n87 2 0\n65 3 0\n52 0 0",
+"output": "YES",
+"hidden": false
+},
+{
+"input": "2\n8 2 0\n10 0 0",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "5\n30 0 2\n93 3 0\n78 4 5\n77 0 0\n84 0 0",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "8\n18 0 2\n19 3 4\n11 6 5\n19 8 0\n13 0 7\n1 0 0\n14 0 0\n12 0 0",
+"output": "NO",
+"hidden": true
+},
+{
+"input": "12\n99 2 0\n55 3 5\n34 4 6\n12 0 7\n79 12 11\n49 9 8\n29 10 0\n51 0 0\n39 0 0\n26 0 0\n96 0 0\n56 0 0",
+"output": "YES",
+"hidden": true
+},
+{
+"input": "20\n11 2 4\n17 3 18\n1 5 8\n9 0 7\n19 0 6\n11 0 13\n17 9 10\n16 14 0\n11 12 17\n6 11 19\n16 0 0\n16 0 0\n10 15 0\n14 0 16\n5 0 0\n4 0 0\n20 0 0\n2 0 0\n15 20 0\n15 0 0",
+"output": "NO",
+"hidden": true
+}
+]
+},
+{
+"slug": "kth-smallest-in-bst",
+"title": "Kth Smallest in BST",
+"difficulty": "Medium",
+"topics": [
+"Trees"
+],
+"points": 200,
+"timeLimit": 1,
+"memoryLimit": 256,
+"description": "Line 1: n k. Then n lines \"value left right\" (0 = no child, root is node 1). The tree is a BST. Print the k-th smallest value.",
+"sampleInput": "3 3\n68 3 2\n72 0 0\n57 0 0",
+"sampleOutput": "72",
+"tests": [
+{
+"input": "3 3\n68 3 2\n72 0 0\n57 0 0",
+"output": "72",
+"hidden": false
+},
+{
+"input": "2 2\n3 0 2\n38 0 0",
+"output": "38",
+"hidden": true
+},
+{
+"input": "5 3\n56 3 2\n98 0 0\n7 5 4\n10 0 0\n2 0 0",
+"output": "10",
+"hidden": true
+},
+{
+"input": "8 3\n70 3 2\n89 0 7\n22 0 4\n47 5 6\n28 0 8\n49 0 0\n91 0 0\n36 0 0",
+"output": "36",
+"hidden": true
+},
+{
+"input": "12 11\n46 5 2\n75 3 9\n69 4 6\n66 7 0\n4 0 11\n70 0 0\n48 0 8\n51 0 10\n85 0 0\n52 0 0\n20 0 12\n40 0 0",
+"output": "75",
+"hidden": true
+},
+{
+"input": "20 20\n79 2 8\n32 3 11\n27 4 20\n23 5 10\n4 12 6\n16 7 0\n11 14 0\n82 0 9\n95 15 0\n25 0 0\n34 0 13\n3 0 0\n63 18 16\n8 0 0\n90 17 0\n75 0 0\n86 0 0\n38 0 19\n43 0 0\n28 0 0",
+"output": "95",
+"hidden": true
+}
+]
+},
+{
+"slug": "diameter-of-binary-tree",
+"title": "Diameter of Binary Tree",
+"difficulty": "Hard",
+"topics": [
+"Trees"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n-1 edges \"u v\". Print the diameter: the number of edges on the longest path.",
+"sampleInput": "3\n1 2\n2 3",
+"sampleOutput": "2",
+"tests": [
+{
+"input": "3\n1 2\n2 3",
+"output": "2",
+"hidden": false
+},
+{
+"input": "2\n1 2",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5\n1 2\n2 3\n3 4\n3 5",
+"output": "3",
+"hidden": true
+},
+{
+"input": "8\n1 2\n2 3\n3 4\n3 5\n5 6\n5 7\n3 8",
+"output": "4",
+"hidden": true
+},
+{
+"input": "12\n1 2\n1 3\n3 4\n3 5\n2 6\n6 7\n3 8\n8 9\n7 10\n3 11\n3 12",
+"output": "7",
+"hidden": true
+},
+{
+"input": "20\n1 2\n2 3\n2 4\n3 5\n2 6\n3 7\n7 8\n4 9\n8 10\n6 11\n1 12\n4 13\n8 14\n12 15\n11 16\n2 17\n3 18\n18 19\n19 20",
+"output": "7",
+"hidden": true
+}
+]
+},
+{
+"slug": "tree-serialization",
+"title": "Tree Serialization",
+"difficulty": "Hard",
+"topics": [
+"Trees"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print the preorder traversal, writing # for each missing child, separated by spaces.",
+"sampleInput": "3\n11 2 3\n-7 0 0\n28 0 0",
+"sampleOutput": "11 -7 # # 28 # #",
+"tests": [
+{
+"input": "3\n11 2 3\n-7 0 0\n28 0 0",
+"output": "11 -7 # # 28 # #",
+"hidden": false
+},
+{
+"input": "2\n22 0 2\n29 0 0",
+"output": "22 # 29 # #",
+"hidden": true
+},
+{
+"input": "5\n-8 3 2\n30 4 0\n2 0 0\n26 5 0\n8 0 0",
+"output": "-8 2 # # 30 26 8 # # # #",
+"hidden": true
+},
+{
+"input": "8\n5 2 6\n26 4 3\n-8 0 5\n13 0 0\n6 7 0\n14 8 0\n-9 0 0\n6 0 0",
+"output": "5 26 13 # # -8 # 6 -9 # # # 14 6 # # #",
+"hidden": true
+},
+{
+"input": "12\n2 5 2\n-2 3 6\n1 4 0\n-3 0 7\n21 11 0\n23 8 0\n3 12 9\n10 0 0\n25 0 10\n30 0 0\n19 0 0\n23 0 0",
+"output": "2 21 19 # # # -2 1 -3 # 3 23 # # 25 # 30 # # # 23 10 # # #",
+"hidden": true
+},
+{
+"input": "20\n16 2 18\n-7 3 0\n-7 5 4\n30 7 0\n20 6 0\n9 0 0\n24 0 8\n3 9 16\n14 10 12\n26 11 0\n20 0 17\n14 0 13\n20 14 19\n-4 20 15\n16 0 0\n23 0 0\n26 0 0\n5 0 0\n28 0 0\n3 0 0",
+"output": "16 -7 -7 20 9 # # # 30 24 # 3 14 26 20 # 26 # # # 14 # 20 -4 3 # # 16 # # 28 # # 23 # # # # 5 # #",
+"hidden": true
+}
+]
+},
+{
+"slug": "max-path-sum-in-tree",
+"title": "Max Path Sum in Tree",
+"difficulty": "Hard",
+"topics": [
+"Trees"
+],
+"points": 300,
+"timeLimit": 2,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n lines \"value left right\" for nodes 1..n (0 = no child). The root is node 1. Print the maximum path sum (a path is any connected downward-or-turning route with at least one node).",
+"sampleInput": "3\n-3 2 3\n7 0 0\n0 0 0",
+"sampleOutput": "7",
+"tests": [
+{
+"input": "3\n-3 2 3\n7 0 0\n0 0 0",
+"output": "7",
+"hidden": false
+},
+{
+"input": "2\n6 0 2\n7 0 0",
+"output": "13",
+"hidden": true
+},
+{
+"input": "5\n1 3 2\n20 0 0\n-8 4 0\n7 0 5\n-7 0 0",
+"output": "21",
+"hidden": true
+},
+{
+"input": "8\n8 2 3\n14 5 0\n7 0 4\n8 0 6\n-9 0 7\n8 0 0\n12 8 0\n-5 0 0",
+"output": "48",
+"hidden": true
+},
+{
+"input": "12\n11 2 9\n19 3 4\n-4 6 10\n9 5 0\n-8 7 0\n-3 0 8\n14 11 0\n-1 0 0\n0 0 0\n-5 0 0\n20 0 12\n18 0 0",
+"output": "83",
+"hidden": true
+},
+{
+"input": "20\n10 2 10\n20 4 3\n0 6 5\n15 12 9\n-2 8 18\n18 0 7\n16 0 0\n13 11 16\n-5 0 0\n0 17 19\n10 0 0\n-7 13 15\n9 14 0\n-10 0 0\n19 0 0\n11 0 0\n-9 0 20\n17 0 0\n8 0 0\n-1 0 0",
+"output": "81",
+"hidden": true
+}
+]
+},
+{
+"slug": "centroid-decomposition",
+"title": "Centroid Decomposition",
+"difficulty": "Expert",
+"topics": [
+"Trees"
+],
+"points": 500,
+"timeLimit": 3,
+"memoryLimit": 256,
+"description": "Line 1: n. Then n-1 edges \"u v\". Print the smallest-numbered centroid: a node whose removal leaves every component with at most n/2 nodes.",
+"sampleInput": "3\n1 2\n2 3",
+"sampleOutput": "2",
+"tests": [
+{
+"input": "3\n1 2\n2 3",
+"output": "2",
+"hidden": false
+},
+{
+"input": "2\n1 2",
+"output": "1",
+"hidden": true
+},
+{
+"input": "5\n1 2\n2 3\n2 4\n1 5",
+"output": "2",
+"hidden": true
+},
+{
+"input": "8\n1 2\n2 3\n2 4\n2 5\n1 6\n1 7\n3 8",
+"output": "2",
+"hidden": true
+},
+{
+"input": "12\n1 2\n1 3\n2 4\n3 5\n1 6\n6 7\n6 8\n7 9\n6 10\n8 11\n1 12",
+"output": "1",
+"hidden": true
+},
+{
+"input": "20\n1 2\n2 3\n2 4\n4 5\n1 6\n5 7\n3 8\n1 9\n2 10\n1 11\n6 12\n10 13\n6 14\n9 15\n6 16\n13 17\n5 18\n6 19\n7 20",
+"output": "2",
+"hidden": true
+}
+]
+}
+]
