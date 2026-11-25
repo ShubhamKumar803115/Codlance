@@ -10,11 +10,26 @@ export default function ProblemStatement({ p }) {
         {p.topics?.map((t) => <Pill key={t}>{t}</Pill>)}
       </div>
       <p className="mt-4 whitespace-pre-wrap text-sm leading-relaxed text-slate-700">{p.description}</p>
+
+      {/* Hint section */}
+      {p.explanation && (
+        <div className="mt-4 rounded-xl border border-yellow-200 bg-yellow-50 p-4">
+          <div className="mb-1 flex items-center gap-2 text-sm font-bold text-yellow-800">💡 Hint</div>
+          <p className="text-sm text-yellow-700">{p.explanation}</p>
+        </div>
+      )}
+
+      {/* Sample input / expected output */}
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
-        <div><div className="label">Sample input</div><pre className="overflow-auto rounded-xl bg-slate-50 p-3 text-xs">{p.sampleInput}</pre></div>
-        <div><div className="label">Sample output</div><pre className="overflow-auto rounded-xl bg-slate-50 p-3 text-xs">{p.sampleOutput}</pre></div>
+        <div>
+          <div className="label flex items-center gap-1">📥 Sample input</div>
+          <pre className="overflow-auto rounded-xl bg-slate-50 p-3 text-xs">{p.sampleInput}</pre>
+        </div>
+        <div>
+          <div className="label flex items-center gap-1">📤 Expected output</div>
+          <pre className="overflow-auto rounded-xl bg-slate-50 p-3 text-xs">{p.sampleOutput}</pre>
+        </div>
       </div>
-      {p.explanation && <p className="mt-3 text-sm text-slate-600">{p.explanation}</p>}
     </div>
   );
 }

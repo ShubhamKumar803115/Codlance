@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useParams } from 'next/navigation';
+import { useParams, useRouter } from 'next/navigation';
 import { useCallback, useEffect, useState } from 'react';
 import { api, fmtDate } from '@/lib/api';
 import { useAuth } from '@/context/AuthContext';
@@ -14,6 +14,7 @@ import { DiffBadge, ErrorBox, Loading, OkBox, PhaseBadge, Pill } from '@/compone
 export default function ContestPage() {
   const { id } = useParams();
   const { user } = useAuth();
+  const router = useRouter();
   const [data, setData] = useState(null);
   const [offset, setOffset] = useState(0);
   const [err, setErr] = useState('');
@@ -51,6 +52,7 @@ export default function ContestPage() {
   const running = c.phase === 'ongoing' && part && !over && +new Date(part.deadline) > Date.now() + offset;
   const locked = c.phase === 'ongoing' && !running;
   const isAdmin = user && user.role !== 'user';
+  const finished = over || locked || c.phase === 'completed';
 
   return (
     <AppShell title={c.name}>
@@ -69,6 +71,16 @@ export default function ContestPage() {
           {!isAdmin && c.phase === 'ongoing' && !c.registered && <Pill cls="bg-red-100 text-red-700">Registration closed</Pill>}
           {running && <div className="ml-auto flex items-center gap-2"><span className="text-sm text-slate-500">Time left</span><Timer deadline={part.deadline} offset={offset} onEnd={() => setOver(true)} /></div>}
           {locked && <Pill cls="bg-red-100 text-red-700">Your time is over</Pill>}
+
+          {/* Exit button — shown when the test is finished */}
+          {finished && part && (
+            <button
+              className="btn-danger ml-auto flex items-center gap-2"
+              onClick={() => router.push('/contests')}
+            >
+              🚪 Exit Contest
+            </button>
+          )}
         </div>
         <div className="mt-3 space-y-2"><ErrorBox msg={err} /><OkBox msg={msg} /></div>
       </div>

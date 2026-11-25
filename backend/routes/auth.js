@@ -23,13 +23,31 @@ r.post('/login', ah(async (req, res) => {
 
 r.get('/me', protect, (req, res) => res.json({ user: pub(req.user) }));
 
+// Google / GitHub / LinkedIn se aaye user ko apna JWT de do
+r.post('/social', ah(async (req, res) => {
+  const { name, email, avatar } = req.body;
+  if (!email || !/^\S+@\S+\.\S+$/.test(email))
+    return res.status(400).json({ error: 'Valid email required' });
+
+  let u = await User.findOne({ email: email.toLowerCase() });
+  if (!u) {
+    u = await User.create({
+      name: (name || email.split('@')[0]).trim(),
+      email: email.toLowerCase(),
+      passwordHash: await bcrypt.hash(crypto.randomBytes(16).toString('hex'), 12),
+      avatar: avatar || undefined,
+    });
+  }
+  res.json({ token: sign(u), user: pub(u) });
+}));
+
 r.post('/forgot', ah(async (req, res) => {
   const u = await User.findOne({ email: String(req.body.email || '').toLowerCase() });
   const out = { ok: true, message: 'If the account exists, a reset code was created.' };
   if (u) {
     const code = String(crypto.randomInt(100000, 999999));
     u.resetHash = sha(code); u.resetExpires = new Date(Date.now() + 10 * 60 * 1000); await u.save();
-    console.log(`[reset] code for ${u.email}: ${code}`);   // plug an email provider in here
+    console.log(`[reset] code for ${u.email}: ${code}`);  // plug an email provider in here
     if (process.env.SHOW_RESET_CODE === 'true') out.devCode = code;
   }
   res.json(out);

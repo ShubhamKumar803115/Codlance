@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAuth } from '@/context/AuthContext';
+import { useTheme } from '@/context/ThemeContext';
 import Logo from '@/components/Logo';
 import { Spinner } from '@/components/ui';
 
@@ -10,6 +11,7 @@ const NAV = [['/dashboard', 'Dashboard', '▦'], ['/problems', 'Problems', '</>'
 
 export default function AppShell({ title, children, adminOnly = false }) {
   const { user, loading, logout } = useAuth();
+  const { dark, toggle } = useTheme();
   const router = useRouter();
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -21,12 +23,12 @@ export default function AppShell({ title, children, adminOnly = false }) {
     else if (adminOnly && user.role === 'user') router.replace('/dashboard');
   }, [loading, user, adminOnly, router]);
 
-  if (loading || !user) return <div className="grid min-h-screen place-items-center"><Spinner /></div>;
+  if (loading || !user) return <div className="grid min-h-screen place-items-center dark:bg-slate-900"><Spinner /></div>;
   const links = user.role === 'user' ? NAV : [...NAV, ['/admin', 'Admin', '🛠']];
   const search = (e) => { e.preventDefault(); router.push(`/problems?q=${encodeURIComponent(q)}`); };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen dark:bg-slate-900 dark:text-slate-100">
       <aside className={`fixed inset-y-0 left-0 z-30 flex w-60 flex-col bg-navy p-4 transition-transform md:translate-x-0 ${open ? '' : '-translate-x-full'}`}>
         <Link href="/dashboard" className="mb-6 block px-1"><Logo dark size={160} /></Link>
         <nav className="flex flex-1 flex-col gap-1">
@@ -44,12 +46,21 @@ export default function AppShell({ title, children, adminOnly = false }) {
         </div>
       </aside>
       <div className="md:ml-60">
-        <header className="sticky top-0 z-20 flex items-center gap-3 border-b border-slate-200 bg-white px-4 py-3 md:px-8">
-          <button className="rounded-lg border border-slate-200 px-2.5 py-1 md:hidden" onClick={() => setOpen(!open)} aria-label="Menu">☰</button>
-          <h1 className="hidden text-lg font-bold sm:block">{title}</h1>
+        <header className="sticky top-0 z-20 flex items-center gap-3 border-b border-slate-200 bg-white px-4 py-3 dark:border-slate-700 dark:bg-slate-800 md:px-8">
+          <button className="rounded-lg border border-slate-200 px-2.5 py-1 dark:border-slate-600 dark:text-white md:hidden" onClick={() => setOpen(!open)} aria-label="Menu">☰</button>
+          <h1 className="hidden text-lg font-bold dark:text-white sm:block">{title}</h1>
           <form onSubmit={search} className="ml-auto w-full max-w-sm">
             <input className="input py-2" placeholder="🔍 Search questions or topics (e.g. Trees)…" value={q} onChange={(e) => setQ(e.target.value)} />
           </form>
+          {/* Theme toggle */}
+          <button
+            onClick={toggle}
+            className="ml-2 flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white text-lg transition hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-700 dark:hover:bg-slate-600"
+            aria-label="Toggle dark/light mode"
+            title={dark ? 'Switch to light mode' : 'Switch to dark mode'}
+          >
+            {dark ? '☀️' : '🌙'}
+          </button>
         </header>
         <main className="mx-auto max-w-6xl p-4 md:p-8">{children}</main>
       </div>
