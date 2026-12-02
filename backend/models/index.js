@@ -2,16 +2,18 @@ const mongoose = require('mongoose');
 const { Schema } = mongoose;
 const oid = (ref) => ({ type: Schema.Types.ObjectId, ref });
 
-const User = mongoose.model('User', new Schema({
+/* ---------- User ---------- */
+const userSchema = new Schema({
   name: { type: String, required: true, trim: true, minlength: 3, maxlength: 30 },
   email: { type: String, required: true, unique: true, lowercase: true, trim: true },
   passwordHash: { type: String, required: true, select: false },
   role: { type: String, enum: ['user', 'admin', 'superadmin'], default: 'user' },
   resetHash: { type: String, select: false },
   resetExpires: Date,
-}, { timestamps: true }));
+}, { timestamps: true });
 
-const Problem = mongoose.model('Problem', new Schema({
+/* ---------- Problem ---------- */
+const problemSchema = new Schema({
   slug: { type: String, unique: true, required: true },
   title: { type: String, required: true, trim: true },
   difficulty: { type: String, enum: ['Easy', 'Medium', 'Hard', 'Expert'], required: true, index: true },
@@ -25,9 +27,10 @@ const Problem = mongoose.model('Problem', new Schema({
   points: { type: Number, required: true },
   languages: { type: [String], default: ['C', 'C++', 'Python', 'Java', 'JavaScript'] },
   tests: { type: [{ input: String, output: String, hidden: { type: Boolean, default: true }, _id: false }], select: false },
-}, { timestamps: true }));
+}, { timestamps: true });
 
-const Contest = mongoose.model('Contest', new Schema({
+/* ---------- Contest ---------- */
+const contestSchema = new Schema({
   name: { type: String, required: true, trim: true, minlength: 3 },
   category: { type: String, enum: ['Beginner', 'Intermediate', 'Advanced', 'Expert', 'Weekly Challenge', 'University Contest', 'Special Contest'], default: 'Beginner' },
   description: { type: String, default: '' },
@@ -42,8 +45,9 @@ const Contest = mongoose.model('Contest', new Schema({
   problems: [oid('Problem')],
   registered: [oid('User')],
   createdBy: oid('User'),
-}, { timestamps: true }));
+}, { timestamps: true });
 
+/* ---------- Participation ---------- */
 const partSchema = new Schema({
   user: { ...oid('User'), required: true },
   contest: { ...oid('Contest'), required: true },
@@ -51,8 +55,8 @@ const partSchema = new Schema({
   deadline: { type: Date, required: true },
 });
 partSchema.index({ user: 1, contest: 1 }, { unique: true });
-const Participation = mongoose.model('Participation', partSchema);
 
+/* ---------- Submission ---------- */
 const subSchema = new Schema({
   user: { ...oid('User'), required: true, index: true },
   problem: { ...oid('Problem'), required: true, index: true },
@@ -64,6 +68,12 @@ const subSchema = new Schema({
   points: { type: Number, default: 0 },
 }, { timestamps: true });
 subSchema.index({ contest: 1, createdAt: 1 });
-const Submission = mongoose.model('Submission', subSchema);
+
+/* Guard against "Cannot overwrite model" in Next.js dev hot reload */
+const User = mongoose.models.User || mongoose.model('User', userSchema);
+const Problem = mongoose.models.Problem || mongoose.model('Problem', problemSchema);
+const Contest = mongoose.models.Contest || mongoose.model('Contest', contestSchema);
+const Participation = mongoose.models.Participation || mongoose.model('Participation', partSchema);
+const Submission = mongoose.models.Submission || mongoose.model('Submission', subSchema);
 
 module.exports = { User, Problem, Contest, Participation, Submission };

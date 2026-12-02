@@ -1,55 +1,71 @@
-# Codlance: Next.js + Express + MongoDB coding contest platform
+# Codlance: Separated React (Vite) Frontend & Next.js App Router Backend
+
+A competitive programming platform with clean architecture separation between the frontend single-page application and the server-side backend API.
 
 ```
 codlance/
-  frontend/   Next.js 14 (App Router, JavaScript, Tailwind CSS, Monaco editor)
-  backend/    Express + Mongoose + JWT API, Judge0 judging, seed data (58 problems with tests)
-  render.yaml Render blueprint for the backend
+  frontend/     React 18 + Vite SPA, Tailwind CSS, React Router, Monaco Editor
+  backend/      Next.js 14 (App Router API Route Handlers), Mongoose, MongoDB Atlas, Judge0
 ```
 
-## Run locally (Node 18+ and a MongoDB, e.g. Atlas free tier or local `mongod`)
+## Running the Application
 
-Terminal 1, backend:
+### Terminal 1: Next.js Backend
 ```bash
 cd backend
 npm install
-cp .env.example .env        # Windows: copy .env.example .env, then edit MONGODB_URI and JWT_SECRET
-npm run seed                # 58 problems + tests, admin, demo user, 4 sample contests
-npm run dev                 # http://localhost:4000/health
+cp .env.example .env     # Ensure MONGODB_URI and JWT_SECRET are set
+npm run seed             # Seed 58 problems, test cases, admin, user, sample contests
+npm run dev              # Runs Next.js backend on http://localhost:3000
 ```
-Terminal 2, frontend:
+
+### Terminal 2: React (Vite) Frontend
 ```bash
 cd frontend
 npm install
-cp .env.local.example .env.local     # NEXT_PUBLIC_API_URL=http://localhost:4000
-npm run dev                          # http://localhost:3000
+cp .env.example .env     # Sets VITE_API_URL=http://localhost:3000
+npm run dev              # Runs Vite dev server on http://localhost:5173
 ```
-Seeded logins: admin `admin@codlance.dev` / `admin123` (or ADMIN_EMAIL/ADMIN_PASSWORD from .env), user `user@codlance.dev` / `user123`.
 
-## Features and where they live
-| Feature | Frontend | Backend |
-|---|---|---|
-| Register / login / forgot + reset password, roles user/admin/superadmin | `app/login`, `app/register`, `app/forgot` | `routes/auth.js`, `middleware/auth.js` |
-| Dashboard (stats, weekly activity, achievements, top coders) | `app/dashboard` | `routes/users.js` (`/me/stats`) |
-| Problems (4 difficulty levels, search, topics) | `app/problems`, `app/problems/[slug]` | `routes/problems.js` |
-| Contests: list, register/cancel, private invite codes, start, server-synced timer | `app/contests`, `app/contests/[id]`, `components/Timer.js` | `routes/contests.js` |
-| Code editor + Run / Submit in C, C++, Python, Java, JavaScript | `components/Workspace.js` | `routes/submissions.js`, `services/judge.js` (Judge0) |
-| Submission history | `app/submissions` | `routes/submissions.js` |
-| Leaderboards (global + per contest, penalty tie-breaks) | `app/leaderboard`, `components/Board.js` | `routes/leaderboard.js` |
-| Profile (edit name/password, topics, achievements) | `app/profile` | `routes/users.js` |
-| Admin: create/publish/cancel/delete contests, **Go live now / End now**, registrations, problems with test cases, users and roles, submissions | `app/admin` | `routes/contests.js`, `routes/problems.js`, `routes/admin.js` |
+Seeded test logins:
+- Admin: `admin@codlance.dev` / `admin123`
+- User: `user@codlance.dev` / `user123`
 
-Rules enforced on the server: contest phase and deadlines use server time; one participation record per user and contest (unique index); submissions rejected after the deadline or for unregistered users; points awarded only on the first Accepted per contest problem; hidden tests never leave the server (`tests` is `select:false`); 64 KB code limit; 3-second rate limit per user.
+## Architecture & Technology Separation
 
-## API summary (all under /api)
-`POST auth/register|login|forgot|reset`, `GET auth/me` | `GET problems`, `GET problems/:slug`, admin `POST/PUT/DELETE problems` | `GET contests`, `GET contests/:id`, `POST|DELETE contests/:id/register`, `POST contests/:id/start`, admin `POST contests`, `PUT|DELETE contests/:id`, `POST contests/:id/publish|cancel|go-live|end`, `GET contests/:id/registrations` | `POST submissions/run`, `POST submissions`, `GET submissions/mine`, admin `GET submissions` | `GET leaderboard`, `GET leaderboard/contest/:id` | `GET users/me/stats`, `PUT users/me` | admin `GET admin/overview|users`, `PUT admin/users/:id/role`
+### Frontend (`frontend/`)
+- **Core**: React 18, JavaScript (JSX), Vite build tool
+- **Routing**: React Router v6 (`react-router-dom`)
+- **Styling**: Tailwind CSS with dark mode support
+- **Editor**: Monaco Editor (`@monaco-editor/react`)
+- **API Client**: Standalone service configured via `VITE_API_URL`
+- **Zero Next.js / Zero SSR dependencies**: Pure, client-rendered SPA
 
-## Deploy
-Backend on Render: push the repo, create a Blueprint from `render.yaml`, set MONGODB_URI and FRONTEND_URL (your Vercel URL), run `npm run seed` once in the Render shell.
-Frontend on Vercel: Root Directory `frontend`, env var NEXT_PUBLIC_API_URL = your Render URL.
+### Backend (`backend/`)
+- **Framework**: Next.js 14 with App Router
+- **Runtime**: Node.js runtime with Next.js Route Handlers (`app/api/**/route.js`)
+- **Database**: MongoDB Atlas with Mongoose schemas
+- **Auth**: JWT-based authentication with bcrypt password hashing and RBAC (`user`, `admin`, `superadmin`)
+- **Code Execution**: Remote Judge0 API sandbox integration for C, C++, Python, Java, JavaScript
+- **CORS**: Edge middleware configured securely for Vite frontend origin (`http://localhost:5173`)
+- **Zero Express dependencies**: Express server, Express routers, and Express middleware completely removed
 
-## Honest notes
-- Judging needs Judge0. The public `https://ce.judge0.com` is fine for testing but rate limited; use your own Judge0 or a RapidAPI key (`JUDGE0_KEY`) for real contests.
-- Leaderboards refresh by polling every 15 seconds; Socket.IO is not included.
-- Password-reset codes are logged and, when `SHOW_RESET_CODE=true`, returned in the API response (development). Connect an email provider in `routes/auth.js` for production.
-- CSV export of contest results and contest analytics charts are not included.
+## Features
+- **Authentication**: JWT register, login, forgot password, profile edit, role-based protection
+- **Interactive Practice**: 58 curated problems across difficulty tiers (Easy, Medium, Hard, Expert)
+- **Monaco Code Editor**: Code runner supporting 5 languages (C, C++, Python, Java, JavaScript) with sample test cases
+- **Sandboxed Judging**: Server-side test evaluation using Judge0 with hidden test cases
+- **Contest Engine**: Real-time timer synchronized with server clock, individual countdowns, anti-cheat server enforcement
+- **Live Leaderboard**: Global rankings and per-contest leaderboards with penalty time tie-breaking
+- **User Dashboard**: Solved problems tracking, streak counting, activity charts, and achievements
+- **Admin Panel**: Contest lifecycle management (Draft, Publish, Go Live, End, Cancel), problem management, user role assignment
+
+## Builds
+To build both applications separately:
+```bash
+# Backend build
+cd backend && npm run build
+
+# Frontend build
+cd frontend && npm run build
+```
