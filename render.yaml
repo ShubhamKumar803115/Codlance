@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: codlance-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - { key: MONGODB_URI, sync: false }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: FRONTEND_URL, sync: false }
+      - { key: JUDGE0_URL, value: https://ce.judge0.com }
+      - { key: JUDGE0_KEY, sync: false }
